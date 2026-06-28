@@ -1,0 +1,30 @@
+{
+  "source_file": "olist_order_items_dataset.csv",
+  "rows": 112650,
+  "unique_orders": 98666,
+  "expensive_items_price_ge_500": 3239,
+  "total_products_value": 13591643.7,
+  "total_freight_value": 2251909.54,
+  "top_sellers_by_value": [
+    {
+      "seller_id": "4869f7a5dfa277a7dca6462dcf3b52b2",
+      "value": 249640.7
+    },
+    {
+      "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+      "value": 239536.44
+    },
+    {
+      "seller_id": "53243585a1d6dc2643021fd1853d8905",
+      "value": 235856.68
+    },
+    {
+      "seller_id": "4a3ca9315b744ce9f8e9374361493884",
+      "value": 235539.96
+    },
+    {
+      "seller_id": "fa1c13f2614d7b5c4749cbc52fecda94",
+      "value": 204084.73
+    }
+  ]
+}

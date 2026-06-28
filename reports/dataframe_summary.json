@@ -1,0 +1,95 @@
+{
+  "source": "Kaggle Olist Brazilian E-Commerce",
+  "all_sales_rows": 112650,
+  "delivered_sales_rows": 108660,
+  "category_state_groups": 1362,
+  "monthly_groups": 23,
+  "top_category_state_rows": [
+    {
+      "category": "bed_bath_table",
+      "customer_state": "SP",
+      "orders": 4347,
+      "items": 5157,
+      "products_value": 472238.07,
+      "freight_value": 76823.82,
+      "total_value": 549061.89,
+      "avg_delivery_days": 9.15
+    },
+    {
+      "category": "health_beauty",
+      "customer_state": "SP",
+      "orders": 3715,
+      "items": 4125,
+      "products_value": 453916.48,
+      "freight_value": 56338.9,
+      "total_value": 510255.38,
+      "avg_delivery_days": 8.15
+    },
+    {
+      "category": "watches_gifts",
+      "customer_state": "SP",
+      "orders": 2090,
+      "items": 2234,
+      "products_value": 421546.6,
+      "freight_value": 27036.16,
+      "total_value": 448582.76,
+      "avg_delivery_days": 8.27
+    },
+    {
+      "category": "sports_leisure",
+      "customer_state": "SP",
+      "orders": 3216,
+      "items": 3576,
+      "products_value": 375044.87,
+      "freight_value": 53167.58,
+      "total_value": 428212.45,
+      "avg_delivery_days": 8.62
+    },
+    {
+      "category": "computers_accessories",
+      "customer_state": "SP",
+      "orders": 2616,
+      "items": 3099,
+      "products_value": 341044.96,
+      "freight_value": 45235.69,
+      "total_value": 386280.65,
+      "avg_delivery_days": 9.83
+    }
+  ],
+  "top_monthly_rows": [
+    {
+      "order_month": "2016-09",
+      "orders": 1,
+      "items": 3,
+      "total_value": 143.46
+    },
+    {
+      "order_month": "2016-10",
+      "orders": 263,
+      "items": 311,
+      "total_value": 46394.74
+    },
+    {
+      "order_month": "2016-12",
+      "orders": 1,
+      "items": 1,
+      "total_value": 19.62
+    },
+    {
+      "order_month": "2017-01",
+      "orders": 740,
+      "items": 901,
+      "total_value": 125683.64
+    },
+    {
+      "order_month": "2017-02",
+      "orders": 1603,
+      "items": 1802,
+      "total_value": 261694.98
+    }
+  ],
+  "outputs": {
+    "category_state_parquet": "data/processed/sales_by_category_state_parquet",
+    "monthly_sales_parquet": "data/processed/monthly_sales_parquet"
+  }
+}
